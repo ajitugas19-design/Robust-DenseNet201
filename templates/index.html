@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NailDiag AI — Klasifikasi Citra Penyakit Kuku</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f4f7fb;
+      --bg-white: #ffffff;
+      --surface-soft: #f8fafc;
+      --blue-50: #eff6ff;
+      --blue-100: #dbeafe;
+      --blue-200: #bfdbfe;
+      --blue-500: #3b82f6;
+      --blue-600: #2563eb;
+      --blue-700: #1d4ed8;
+      --blue-800: #1e40af;
+      --navy-900: #0f172a;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-400: #94a3b8;
+      --border: #e2e8f0;
+      --ok-bg: #ecfdf5;
+      --ok-text: #047857;
+      --ok-border: #a7f3d0;
+      --warn-bg: #fffbeb;
+      --warn-text: #b45309;
+      --warn-border: #fde68a;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow-card: 0 10px 30px -5px rgba(37, 99, 235, 0.06), 0 4px 12px -2px rgba(15, 23, 42, 0.03);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--navy-900);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    .navbar {
+      background-color: var(--bg-white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .navbar-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-text h1 span {
+      color: var(--blue-600);
+    }
+
+    .brand-text p {
+      font-size: 0.8rem;
+      color: var(--slate-500);
+      font-weight: 500;
+    }
+
+    .status-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-white);
+      color: var(--slate-600);
+    }
+
+    .pill.blue {
+      background: var(--blue-50);
+      color: var(--blue-700);
+      border-color: var(--blue-200);
+    }
+
+    .pill.ok {
+      background: var(--ok-bg);
+      color: var(--ok-text);
+      border-color: var(--ok-border);
+    }
+
+    .pill.warn {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border-color: var(--warn-border);
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    /* Main Grid */
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 28px 24px 44px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .card-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .step-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: var(--blue-50);
+      color: var(--blue-600);
+      font-size: 0.76rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .section-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--slate-600);
+      margin-bottom: 8px;
+    }
+
+    /* Dropzone */
+    .dropzone {
+      border: 1.5px dashed #93c5fd;
+      border-radius: 12px;
+      background: var(--blue-50);
+      padding: 22px 16px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .dropzone:hover,
+    .dropzone.dragover {
+      border-color: var(--blue-600);
+      background: #e0edff;
+    }
+
+    .upload-icon {
+      width: 40px;
+      height: 40px;
+      margin: 0 auto 8px;
+      border-radius: 10px;
+      background: var(--bg-white);
+      color: var(--blue-600);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .dropzone p {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy-900);
+    }
+
+    .dropzone span {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--slate-500);
+      margin-top: 3px;
+    }
+
+    /* Image Preview */
+    .preview-box {
+      margin-top: 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface-soft);
+      height: 255px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .preview-box img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: none;
+    }
+
+    .preview-placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      color: var(--slate-400);
+    }
+
+    .file-tag {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      right: 8px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(4px);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--slate-600);
+      display: none;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Button */
+    .btn-primary {
+      width: 100%;
+      margin-top: 14px;
+      padding: 12px 18px;
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-700));
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+      transition: transform 0.12s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.32);
+    }
+
+    .btn-primary:disabled {
+      background: #cbd5e1;
+      box-shadow: none;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* Quality Metrics */
+    .quality-section {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .quality-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .q-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .q-item.warn-state {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+
+    .q-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--slate-500);
+    }
+
+    .q-value {
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-top: 3px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .q-item.warn-state .q-value {
+      color: var(--warn-text);
+    }
+
+    /* Right Panel: Diagnostic Result */
+    .result-hero {
+      background: linear-gradient(135deg, var(--blue-50) 0%, #ffffff 100%);
+      border: 1px solid var(--blue-200);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .result-hero::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: var(--blue-600);
+    }
+
+    .result-top-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .model-chip {
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--blue-700);
+      background: var(--bg-white);
+      border: 1px solid var(--blue-200);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .conf-caption {
+      font-size: 0.73rem;
+      font-weight: 600;
+      color: var(--slate-500);
+    }
+
+    .result-main {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .result-label {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      text-transform: capitalize;
+      letter-spacing: -0.02em;
+    }
+
+    .result-score {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--blue-600);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .result-desc {
+      margin-top: 8px;
+      font-size: 0.84rem;
+      color: var(--slate-600);
+      line-height: 1.55;
+    }
+
+    /* Probability List */
+    .prob-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .prob-header span {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--slate-500);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .prob-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .prob-row {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .prob-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+    }
+
+    .prob-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rank-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      width: 22px;
+      height: 18px;
+      border-radius: 5px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface-soft);
+      color: var(--slate-500);
+      border: 1px solid var(--border);
+    }
+
+    .prob-row.is-top .rank-tag {
+      background: var(--blue-600);
+      color: #ffffff;
+      border-color: var(--blue-600);
+    }
+
+    .prob-name {
+      font-weight: 600;
+      color: var(--slate-600);
+      text-transform: capitalize;
+    }
+
+    .prob-row.is-top .prob-name {
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .prob-pct {
+      font-weight: 700;
+      color: var(--slate-500);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .prob-row.is-top .prob-pct {
+      color: var(--blue-600);
+    }
+
+    .bar-track {
+      width: 100%;
+      height: 8px;
+      background: #edf2f7;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: #93c5fd;
+      border-radius: 999px;
+      width: 0%;
+      transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .prob-row.is-top .bar-fill {
+      background: linear-gradient(90deg, var(--blue-600), var(--blue-500));
+    }
+
+    .error-msg {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #b91c1c;
+      font-size: 0.82rem;
+      font-weight: 500;
+      display: none;
+    }
+
+    .spinner {
+      width: 16px;
+      height: 16px;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      border-top-color: #ffffff;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>NailDiag <span>AI</span></h1>
+          <p>Sistem Klasifikasi Citra Penyakit Kuku Otomatis</p>
+        </div>
+      </div>
+
+      <div class="status-group">
+        <span class="pill blue">
+          <span class="dot"></span>
+          {{ device_info }}
+        </span>
+        <span class="pill {{ 'ok' if model_loaded else 'warn' }}">
+          <span class="dot"></span>
+          {{ model_status }}
+        </span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Workspace -->
+  <main class="container">
+    <div class="grid">
+      <!-- Panel Kiri: Unggah Citra -->
+      <section class="card">
+        <div class="card-header">
+          <h2 class="card-title">
+            <span class="step-badge">1</span>
+            Unggah Citra Kuku
+          </h2>
+        </div>
+
+        <div class="dropzone" id="dropzone">
+          <div class="upload-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="17 8 12 3 7 8"/>
+              <line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+          </div>
+          <p>Pilih atau seret foto kuku ke area ini</p>
+          <span>Format didukung: JPG, JPEG, PNG, dan BMP</span>
+          <input type="file" id="fileInput" accept=".jpg,.jpeg,.png,.bmp" hidden />
+        </div>
+
+        <div class="preview-box">
+          <img id="previewImg" alt="Pratinjau Citra Kuku" />
+          <div class="preview-placeholder" id="placeholderText">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="3" ry="3"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 10 5 21"/>
+            </svg>
+            <span>Pratinjau citra akan tampil di sini</span>
+          </div>
+          <div class="file-tag" id="fileTag">
+            <span id="fileNameText">-</span>
+            <span id="fileSizeText">-</span>
+          </div>
+        </div>
+
+        <button class="btn-primary" id="predictBtn" disabled>
+          Analisis Citra
+        </button>
+        <div class="error-msg" id="errorBox"></div>
+
+        <div class="quality-section">
+          <span class="section-label">Pemeriksaan Kualitas Citra</span>
+          <div class="quality-grid">
+            <div class="q-item" id="boxRes">
+              <div class="q-label">Resolusi Asli</div>
+              <div class="q-value" id="qRes">-</div>
+            </div>
+            <div class="q-item" id="boxBright">
+              <div class="q-label">Kecerahan (Brightness)</div>
+              <div class="q-value" id="qBright">-</div>
+            </div>
+            <div class="q-item" id="boxSharp">
+              <div class="q-label">Ketajaman (Blur)</div>
+              <div class="q-value" id="qSharp">-</div>
+            </div>
+            <div class="q-item" id="boxNoise">
+              <div class="q-label">Tingkat Noise</div>
+              <div class="q-value" id="qNoise">-</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Panel Kanan: Hasil Klasifikasi -->
+      <section class="card">
+        <div class="card-header">
+          <h2 class="card-title">
+            <span class="step-badge">2</span>
+            Hasil Klasifikasi &amp; Probabilitas Kelas
+          </h2>
+        </div>
+
+        <div class="result-hero">
+          <div class="result-top-meta">
+            <span class="model-chip">DenseNet201 • Input 224 × 224 RGB</span>
+            <span class="conf-caption">Skor Keyakinan Tertinggi</span>
+          </div>
+          <div class="result-main">
+            <span class="result-label" id="topLabel">Menunggu Citra</span>
+            <span class="result-score" id="topScore">0.00%</span>
+          </div>
+          <p class="result-desc" id="topDesc">
+            Unggah foto kuku dengan pencahayaan yang jelas untuk memulai analisis klasifikasi otomatis pada 9 kategori kondisi kuku.
+          </p>
+        </div>
+
+        <div class="prob-header">
+          <span>Distribusi Probabilitas (9 Kelas)</span>
+          <span>Confidence</span>
+        </div>
+
+        <div class="prob-list" id="probList"></div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const INITIAL_CLASSES = [
+      "beau_s line", "black line", "clubbing", "mees_ line",
+      "normal", "onycholysis", "other", "terry_s nail", "white spot"
+    ];
+
+    const dropzone = document.getElementById("dropzone");
+    const fileInput = document.getElementById("fileInput");
+    const previewImg = document.getElementById("previewImg");
+    const placeholderText = document.getElementById("placeholderText");
+    const fileTag = document.getElementById("fileTag");
+    const fileNameText = document.getElementById("fileNameText");
+    const fileSizeText = document.getElementById("fileSizeText");
+    const predictBtn = document.getElementById("predictBtn");
+    const errorBox = document.getElementById("errorBox");
+    const probList = document.getElementById("probList");
+
+    let selectedFile = null;
+
+    function renderBars(items) {
+      probList.innerHTML = "";
+      items.forEach((item, idx) => {
+        const isTop = idx === 0 && item.probability > 0;
+        const row = document.createElement("div");
+        row.className = `prob-row ${isTop ? "is-top" : ""}`;
+        row.innerHTML = `
+          <div class="prob-meta">
+            <div class="prob-left">
+              <span class="rank-tag">${idx + 1}</span>
+              <span class="prob-name">${item.label}</span>
+            </div>
+            <span class="prob-pct">${item.probability.toFixed(2)}%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width: ${item.probability}%;"></div>
+          </div>
+        `;
+        probList.appendChild(row);
+      });
+    }
+
+    renderBars(INITIAL_CLASSES.map(label => ({ label, probability: 0 })));
+
+    function formatBytes(bytes) {
+      if (bytes < 1024) return `${bytes} B`;
+      if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+      return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+    }
+
+    function handleFile(file) {
+      if (!file) return;
+      selectedFile = file;
+      errorBox.style.display = "none";
+
+      fileNameText.textContent = file.name.length > 32 ? file.name.slice(0, 29) + "..." : file.name;
+      fileSizeText.textContent = formatBytes(file.size);
+      fileTag.style.display = "flex";
+
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        previewImg.src = e.target.result;
+        previewImg.style.display = "block";
+        placeholderText.style.display = "none";
+        predictBtn.disabled = false;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    dropzone.addEventListener("click", () => fileInput.click());
+    fileInput.addEventListener("change", (e) => handleFile(e.target.files[0]));
+
+    dropzone.addEventListener("dragover", (e) => {
+      e.preventDefault();
+      dropzone.classList.add("dragover");
+    });
+
+    dropzone.addEventListener("dragleave", () => {
+      dropzone.classList.remove("dragover");
+    });
+
+    dropzone.addEventListener("drop", (e) => {
+      e.preventDefault();
+      dropzone.classList.remove("dragover");
+      if (e.dataTransfer.files.length > 0) {
+        handleFile(e.dataTransfer.files[0]);
+      }
+    });
+
+    function updateQualityBox(boxId, valueElId, text, warnKeywords) {
+      const box = document.getElementById(boxId);
+      const valEl = document.getElementById(valueElId);
+      valEl.textContent = text;
+      const isWarn = warnKeywords.some(kw => text.toLowerCase().includes(kw));
+      box.classList.toggle("warn-state", isWarn);
+    }
+
+    async function runPrediction() {
+      if (!selectedFile) return;
+
+      predictBtn.disabled = true;
+      predictBtn.innerHTML = `<span class="spinner"></span> Menganalisis Citra...`;
+      errorBox.style.display = "none";
+
+      const formData = new FormData();
+      formData.append("file", selectedFile);
+
+      try {
+        const res = await fetch("/predict", {
+          method: "POST",
+          body: formData
+        });
+        const data = await res.json();
+
+        if (!res.ok) {
+          throw new Error(data.error || "Terjadi kesalahan saat klasifikasi.");
+        }
+
+        document.getElementById("topLabel").textContent = data.top_label;
+        document.getElementById("topScore").textContent = `${data.top_confidence.toFixed(2)}%`;
+        document.getElementById("topDesc").textContent = data.description;
+
+        document.getElementById("qRes").textContent = data.quality.resolution;
+        updateQualityBox("boxBright", "qBright", data.quality.brightness, ["gelap", "terlalu terang"]);
+        updateQualityBox("boxSharp", "qSharp", data.quality.sharpness, ["buram", "blur"]);
+        updateQualityBox("boxNoise", "qNoise", data.quality.noise, ["tinggi"]);
+
+        renderBars(data.predictions);
+      } catch (err) {
+        errorBox.textContent = err.message;
+        errorBox.style.display = "block";
+      } finally {
+        predictBtn.disabled = false;
+        predictBtn.textContent = "Analisis Citra";
+      }
+    }
+
+    predictBtn.addEventListener("click", runPrediction);
+  </script>
+</body>
+</html>

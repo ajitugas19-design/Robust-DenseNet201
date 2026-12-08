@@ -1,0 +1,5 @@
+Kondisi Uji,Skenario 1 (Baseline),Skenario 2 (Albumentations),Penurunan Δ (S1 vs. S2),Rasio Relatif (S1 vs. S2),Status Robustness Skenario 2
+1. Clean,90.74%,87.04%,— (selisih awal -3.70),1.00 vs. 1.00,Sedikit lebih rendah di citra bersih
+2. Gaussian Noise,42.59%,40.74%,48.15 vs. 46.30 poin,0.47 vs. 0.47,Belum robust — kedua model kehilangan >40% performa awal
+3. Gaussian Blur,85.19%,85.19%,5.55 vs. 1.85 poin,0.94 vs. 0.98,Lebih robust — penurunan Δ lebih kecil & rasio relatif lebih tinggi
+4. Brightness,77.78%,57.41%,12.96 vs. 29.63 poin,0.86 vs. 0.66,Tidak robust — penurunan Δ lebih besar dibanding Baseline

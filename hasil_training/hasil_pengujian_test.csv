@@ -1,0 +1,9 @@
+Skenario,Kondisi,Accuracy,Loss,Precision,Recall,F1-Score
+Skenario 1 (Baseline),1. Clean,90.74,0.4689,91.83,90.74,90.64
+Skenario 1 (Baseline),2. Gaussian Noise,42.59,1.475,62.02,42.59,41.69
+Skenario 1 (Baseline),3. Gaussian Blur,85.19,0.5214,87.86,85.19,84.73
+Skenario 1 (Baseline),4. Brightness,77.78,0.7575,82.43,77.78,77.99
+Skenario 2 (Albumentations),1. Clean,87.04,0.5324,88.29,87.04,86.79
+Skenario 2 (Albumentations),2. Gaussian Noise,40.74,1.8017,61.22,40.74,39.14
+Skenario 2 (Albumentations),3. Gaussian Blur,85.19,0.5816,86.1,85.19,85.2
+Skenario 2 (Albumentations),4. Brightness,57.41,1.24,62.85,57.41,57.45

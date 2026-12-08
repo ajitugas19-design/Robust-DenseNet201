@@ -1,0 +1,433 @@
+skenario,kondisi,filepath,label_asli,label_prediksi,confidence
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (54).jpg,4,4,0.9078
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (42).jpg,7,7,0.8933
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (48).jpg,7,7,0.4045
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (28).jpg,6,6,0.7253
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (26).jpg,4,4,0.9329
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (52).jpg,2,2,0.8822
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (57).jpg,6,6,0.917
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (12).jpg,1,1,0.7852
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (21).jpg,1,1,0.4656
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (29).jpg,4,4,0.7639
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (34).jpg,3,3,0.281
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (60).jpg,7,7,0.448
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (30).jpg,2,2,0.337
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (31).jpg,3,3,0.9229
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (55).jpg,8,0,0.5282
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (27).jpg,4,4,0.9353
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (9).jpg,7,7,0.9027
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (19).jpg,4,4,0.9582
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (46).jpg,5,5,0.6068
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (2).jpg,8,8,0.6628
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (16).jpg,3,3,0.7132
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (45).jpg,2,2,0.9461
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (16).jpg,2,2,0.9178
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (23).jpg,8,8,0.834
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (11).JPG,6,6,0.5813
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (9).jpg,6,6,0.6921
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (49).jpg,7,7,0.7954
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (41).jpg,5,5,0.5366
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (16).jpg,0,0,0.8404
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (9).jpg,0,0,0.9475
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (16).jpg,1,1,0.8344
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (17).jpg,2,2,0.9182
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (32).jpg,1,1,0.9127
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (10).jpg,5,5,0.4886
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (31).jpg,5,5,0.991
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (14).jpg,3,3,0.8256
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (39).jpg,3,6,0.3119
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (11).jpg,0,0,0.5864
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (51).jpg,8,8,0.8185
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (1).jpg,3,3,0.7919
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (54).jpg,5,5,0.3131
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (37).jpg,6,6,0.6898
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (41).jpg,1,1,0.5492
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (23).jpg,5,6,0.4718
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (39).jpg,6,6,0.7054
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (41).jpg,0,0,0.8533
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (54).jpg,1,1,0.8595
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (53).jpg,8,8,0.6677
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (3).jpg,0,4,0.3222
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (29).jpg,0,7,0.4735
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (32).jpg,8,8,0.4495
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (53).jpg,7,7,0.8034
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (14).jpg,4,4,0.9175
+Skenario 1 (Baseline),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (3).jpg,2,2,0.7624
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (54).jpg,4,4,0.8834
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (42).jpg,7,0,0.4618
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (48).jpg,7,0,0.408
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (28).jpg,6,0,0.3591
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (26).jpg,4,4,0.7906
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (52).jpg,2,2,0.7367
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (57).jpg,6,6,0.7112
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (12).jpg,1,1,0.3497
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (21).jpg,1,0,0.4348
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (29).jpg,4,6,0.6124
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (34).jpg,3,0,0.5914
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (60).jpg,7,0,0.439
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (30).jpg,2,0,0.5882
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (31).jpg,3,0,0.5791
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (55).jpg,8,0,0.7872
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (27).jpg,4,4,0.8102
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (9).jpg,7,0,0.5367
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (19).jpg,4,6,0.2974
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (46).jpg,5,0,0.7762
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (2).jpg,8,0,0.4047
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (16).jpg,3,0,0.5857
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (45).jpg,2,2,0.4516
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (16).jpg,2,2,0.6794
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (23).jpg,8,0,0.6362
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (11).JPG,6,0,0.5724
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (9).jpg,6,0,0.3919
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (49).jpg,7,7,0.5137
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (41).jpg,5,0,0.5734
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (16).jpg,0,0,0.7956
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (9).jpg,0,0,0.9559
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (16).jpg,1,1,0.4821
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (17).jpg,2,2,0.6317
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (32).jpg,1,1,0.8519
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (10).jpg,5,8,0.3315
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (31).jpg,5,5,0.8001
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (14).jpg,3,0,0.5244
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (39).jpg,3,0,0.484
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (11).jpg,0,0,0.5199
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (51).jpg,8,0,0.6914
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (1).jpg,3,6,0.3453
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (54).jpg,5,0,0.6674
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (37).jpg,6,0,0.8865
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (41).jpg,1,0,0.4809
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (23).jpg,5,0,0.5784
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (39).jpg,6,6,0.445
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (41).jpg,0,0,0.6718
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (54).jpg,1,1,0.3653
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (53).jpg,8,0,0.6798
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (3).jpg,0,0,0.7183
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (29).jpg,0,0,0.4825
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (32).jpg,8,0,0.551
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (53).jpg,7,0,0.2657
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (14).jpg,4,4,0.6315
+Skenario 1 (Baseline),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (3).jpg,2,2,0.5816
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (54).jpg,4,4,0.9199
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (42).jpg,7,7,0.9384
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (48).jpg,7,1,0.2574
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (28).jpg,6,6,0.72
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (26).jpg,4,4,0.9578
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (52).jpg,2,2,0.7298
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (57).jpg,6,6,0.9179
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (12).jpg,1,1,0.8566
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (21).jpg,1,1,0.5613
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (29).jpg,4,4,0.6952
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (34).jpg,3,3,0.3458
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (60).jpg,7,7,0.5748
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (30).jpg,2,2,0.3001
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (31).jpg,3,3,0.9345
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (55).jpg,8,0,0.4641
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (27).jpg,4,4,0.9442
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (9).jpg,7,7,0.8517
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (19).jpg,4,4,0.9652
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (46).jpg,5,5,0.6104
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (2).jpg,8,8,0.7409
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (16).jpg,3,3,0.6917
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (45).jpg,2,2,0.9541
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (16).jpg,2,2,0.914
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (23).jpg,8,8,0.8334
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (11).JPG,6,6,0.8038
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (9).jpg,6,6,0.6189
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (49).jpg,7,7,0.8125
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (41).jpg,5,6,0.2798
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (16).jpg,0,0,0.8058
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (9).jpg,0,0,0.9038
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (16).jpg,1,1,0.8689
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (17).jpg,2,2,0.9093
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (32).jpg,1,1,0.951
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (10).jpg,5,5,0.4139
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (31).jpg,5,5,0.9887
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (14).jpg,3,3,0.9354
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (39).jpg,3,6,0.5549
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (11).jpg,0,0,0.5817
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (51).jpg,8,8,0.6896
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (1).jpg,3,3,0.8488
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (54).jpg,5,4,0.3526
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (37).jpg,6,6,0.776
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (41).jpg,1,1,0.507
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (23).jpg,5,6,0.6384
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (39).jpg,6,6,0.7364
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (41).jpg,0,0,0.6896
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (54).jpg,1,1,0.8825
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (53).jpg,8,8,0.8251
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (3).jpg,0,4,0.4006
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (29).jpg,0,7,0.6518
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (32).jpg,8,8,0.4373
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (53).jpg,7,7,0.8208
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (14).jpg,4,4,0.8821
+Skenario 1 (Baseline),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (3).jpg,2,2,0.7975
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (54).jpg,4,4,0.8018
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (42).jpg,7,7,0.8497
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (48).jpg,7,7,0.6019
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (28).jpg,6,6,0.5778
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (26).jpg,4,4,0.9122
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (52).jpg,2,2,0.6492
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (57).jpg,6,6,0.9259
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (12).jpg,1,1,0.7301
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (21).jpg,1,6,0.6581
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (29).jpg,4,4,0.7141
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (34).jpg,3,8,0.2092
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (60).jpg,7,7,0.7456
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (30).jpg,2,5,0.2542
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (31).jpg,3,3,0.4349
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (55).jpg,8,8,0.4162
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (27).jpg,4,4,0.8511
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (9).jpg,7,7,0.6447
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (19).jpg,4,4,0.5887
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (46).jpg,5,5,0.7227
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (2).jpg,8,0,0.3177
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (16).jpg,3,6,0.7793
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (45).jpg,2,2,0.9145
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (16).jpg,2,2,0.6091
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (23).jpg,8,8,0.2027
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (11).JPG,6,0,0.3602
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (9).jpg,6,6,0.5745
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (49).jpg,7,7,0.9287
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (41).jpg,5,5,0.7383
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (16).jpg,0,0,0.939
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (9).jpg,0,0,0.9548
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (16).jpg,1,1,0.7924
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (17).jpg,2,2,0.4692
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (32).jpg,1,1,0.895
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (10).jpg,5,5,0.3689
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (31).jpg,5,5,0.9909
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (14).jpg,3,3,0.6362
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (39).jpg,3,6,0.3843
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (11).jpg,0,0,0.4975
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (51).jpg,8,6,0.4671
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (1).jpg,3,3,0.6692
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (54).jpg,5,5,0.3415
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (37).jpg,6,6,0.6286
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (41).jpg,1,1,0.492
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (23).jpg,5,6,0.3733
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (39).jpg,6,6,0.459
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (41).jpg,0,0,0.8189
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (54).jpg,1,1,0.8245
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (53).jpg,8,8,0.3969
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (3).jpg,0,4,0.42
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (29).jpg,0,7,0.4717
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (32).jpg,8,6,0.5268
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (53).jpg,7,7,0.6787
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (14).jpg,4,4,0.909
+Skenario 1 (Baseline),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (3).jpg,2,2,0.6585
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (54).jpg,4,4,0.8971
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (42).jpg,7,7,0.9013
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (48).jpg,7,7,0.2658
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (28).jpg,6,6,0.6516
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (26).jpg,4,4,0.9292
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (52).jpg,2,2,0.9755
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (57).jpg,6,6,0.8494
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (12).jpg,1,1,0.933
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (21).jpg,1,1,0.8754
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (29).jpg,4,4,0.8334
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (34).jpg,3,3,0.9235
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (60).jpg,7,7,0.9167
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (30).jpg,2,2,0.3197
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (31).jpg,3,3,0.5876
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (55).jpg,8,8,0.6193
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (27).jpg,4,4,0.9449
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (9).jpg,7,7,0.9525
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (19).jpg,4,4,0.9419
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (46).jpg,5,5,0.8564
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (2).jpg,8,8,0.9454
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (16).jpg,3,3,0.9597
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (45).jpg,2,2,0.9226
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (16).jpg,2,2,0.9728
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (23).jpg,8,8,0.494
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (11).JPG,6,6,0.3274
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (9).jpg,6,6,0.8337
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (49).jpg,7,7,0.4499
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (41).jpg,5,7,0.2371
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (16).jpg,0,0,0.7752
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (9).jpg,0,0,0.7498
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (16).jpg,1,1,0.8952
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (17).jpg,2,2,0.9865
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (32).jpg,1,1,0.9456
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (10).jpg,5,6,0.5273
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (31).jpg,5,5,0.9445
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (14).jpg,3,3,0.9178
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (39).jpg,3,6,0.3566
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (11).jpg,0,0,0.4104
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (51).jpg,8,8,0.8891
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (1).jpg,3,3,0.9476
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (54).jpg,5,1,0.2193
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (37).jpg,6,6,0.6782
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (41).jpg,1,1,0.8455
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (23).jpg,5,5,0.6343
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (39).jpg,6,5,0.7266
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (41).jpg,0,0,0.9654
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (54).jpg,1,1,0.9434
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (53).jpg,8,8,0.9393
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (3).jpg,0,4,0.7149
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (29).jpg,0,0,0.2846
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (32).jpg,8,6,0.5193
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (53).jpg,7,7,0.9182
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (14).jpg,4,4,0.9596
+Skenario 2 (Albumentations),1. Clean,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (3).jpg,2,2,0.9611
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (54).jpg,4,4,0.7447
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (42).jpg,7,0,0.3358
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (48).jpg,7,0,0.3877
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (28).jpg,6,6,0.3989
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (26).jpg,4,4,0.6181
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (52).jpg,2,0,0.3036
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (57).jpg,6,0,0.4353
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (12).jpg,1,1,0.8346
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (21).jpg,1,1,0.7373
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (29).jpg,4,6,0.3973
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (34).jpg,3,0,0.5795
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (60).jpg,7,0,0.3016
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (30).jpg,2,0,0.515
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (31).jpg,3,0,0.3623
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (55).jpg,8,0,0.8494
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (27).jpg,4,4,0.5672
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (9).jpg,7,7,0.4649
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (19).jpg,4,4,0.3977
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (46).jpg,5,0,0.3948
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (2).jpg,8,0,0.5191
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (16).jpg,3,0,0.7941
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (45).jpg,2,0,0.3032
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (16).jpg,2,2,0.5846
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (23).jpg,8,0,0.4967
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (11).JPG,6,0,0.5229
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (9).jpg,6,0,0.7433
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (49).jpg,7,7,0.3071
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (41).jpg,5,6,0.7562
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (16).jpg,0,0,0.5922
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (9).jpg,0,0,0.919
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (16).jpg,1,1,0.6126
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (17).jpg,2,0,0.4035
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (32).jpg,1,1,0.8628
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (10).jpg,5,6,0.4854
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (31).jpg,5,5,0.5391
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (14).jpg,3,0,0.9394
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (39).jpg,3,0,0.6683
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (11).jpg,0,0,0.7116
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (51).jpg,8,0,0.6295
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (1).jpg,3,0,0.8698
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (54).jpg,5,0,0.6361
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (37).jpg,6,0,0.9151
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (41).jpg,1,1,0.5048
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (23).jpg,5,0,0.4429
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (39).jpg,6,6,0.3869
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (41).jpg,0,0,0.5136
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (54).jpg,1,0,0.638
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (53).jpg,8,0,0.7162
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (3).jpg,0,0,0.3905
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (29).jpg,0,0,0.3859
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (32).jpg,8,0,0.4022
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (53).jpg,7,6,0.4342
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (14).jpg,4,4,0.4242
+Skenario 2 (Albumentations),2. Gaussian Noise,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (3).jpg,2,0,0.3434
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (54).jpg,4,4,0.8868
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (42).jpg,7,7,0.9122
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (48).jpg,7,7,0.3592
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (28).jpg,6,6,0.7238
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (26).jpg,4,4,0.9091
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (52).jpg,2,2,0.7312
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (57).jpg,6,6,0.8428
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (12).jpg,1,1,0.9587
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (21).jpg,1,1,0.8809
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (29).jpg,4,4,0.8488
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (34).jpg,3,3,0.9461
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (60).jpg,7,7,0.9156
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (30).jpg,2,2,0.5438
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (31).jpg,3,3,0.6552
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (55).jpg,8,8,0.4699
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (27).jpg,4,4,0.9215
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (9).jpg,7,7,0.9414
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (19).jpg,4,4,0.9091
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (46).jpg,5,5,0.8429
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (2).jpg,8,8,0.9589
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (16).jpg,3,3,0.9561
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (45).jpg,2,2,0.9368
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (16).jpg,2,2,0.9664
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (23).jpg,8,0,0.3545
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (11).JPG,6,0,0.3276
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (9).jpg,6,6,0.5745
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (49).jpg,7,7,0.5961
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (41).jpg,5,6,0.245
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (16).jpg,0,0,0.5926
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (9).jpg,0,0,0.8504
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (16).jpg,1,1,0.8221
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (17).jpg,2,2,0.9716
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (32).jpg,1,1,0.9672
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (10).jpg,5,5,0.3836
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (31).jpg,5,5,0.96
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (14).jpg,3,3,0.9521
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (39).jpg,3,6,0.555
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (11).jpg,0,0,0.4319
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (51).jpg,8,8,0.9028
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (1).jpg,3,3,0.9705
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (54).jpg,5,8,0.1789
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (37).jpg,6,6,0.7223
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (41).jpg,1,1,0.7538
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (23).jpg,5,5,0.6182
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (39).jpg,6,5,0.7147
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (41).jpg,0,0,0.9
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (54).jpg,1,1,0.9073
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (53).jpg,8,8,0.9531
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (3).jpg,0,4,0.7543
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (29).jpg,0,0,0.3375
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (32).jpg,8,0,0.2393
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (53).jpg,7,7,0.8902
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (14).jpg,4,4,0.844
+Skenario 2 (Albumentations),3. Gaussian Blur,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (3).jpg,2,2,0.9535
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (54).jpg,4,6,0.4321
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (42).jpg,7,7,0.8098
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (48).jpg,7,7,0.3979
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (28).jpg,6,0,0.3876
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (26).jpg,4,5,0.3329
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (52).jpg,2,2,0.9875
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (57).jpg,6,6,0.8657
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (12).jpg,1,1,0.9268
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (21).jpg,1,6,0.4661
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (29).jpg,4,4,0.4605
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (34).jpg,3,3,0.8497
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (60).jpg,7,7,0.7622
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (30).jpg,2,0,0.3439
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (31).jpg,3,5,0.3515
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (55).jpg,8,6,0.8417
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (27).jpg,4,4,0.7736
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (9).jpg,7,6,0.4821
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (19).jpg,4,5,0.8912
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (46).jpg,5,5,0.9632
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (2).jpg,8,0,0.4337
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (16).jpg,3,2,0.3599
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (45).jpg,2,2,0.8762
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (16).jpg,2,2,0.5728
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (23).jpg,8,6,0.5729
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (11).JPG,6,8,0.378
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (9).jpg,6,6,0.8582
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (49).jpg,7,7,0.6927
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (41).jpg,5,6,0.4922
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (16).jpg,0,0,0.7796
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (9).jpg,0,0,0.8981
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (16).jpg,1,1,0.8677
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (17).jpg,2,2,0.4637
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (32).jpg,1,1,0.9528
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (10).jpg,5,5,0.5346
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (31).jpg,5,5,0.9636
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (14).jpg,3,3,0.853
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (39).jpg,3,6,0.5685
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (11).jpg,0,0,0.515
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (51).jpg,8,5,0.5732
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\mees_ line\mees_line (1).jpg,3,3,0.9506
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (54).jpg,5,5,0.8731
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (37).jpg,6,2,0.4493
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (41).jpg,1,1,0.557
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\onycholysis\onycholysis (23).jpg,5,5,0.8522
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\other\other (39).jpg,6,5,0.9854
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (41).jpg,0,0,0.8033
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\black line\black_line (54).jpg,1,1,0.9356
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (53).jpg,8,5,0.732
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (3).jpg,0,4,0.4384
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\beau_s line\beau (29).jpg,0,6,0.2614
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\white spot\white (32).jpg,8,6,0.5456
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\terry_s nail\terry (53).jpg,7,6,0.6923
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\normal\normal (14).jpg,4,4,0.9524
+Skenario 2 (Albumentations),4. Brightness,D:\PROPOSAL SKRIPSI !!!!!!!!!!!!!!!!!!\Baru\Nail\clubbing\clubbing (3).jpg,2,2,0.3178

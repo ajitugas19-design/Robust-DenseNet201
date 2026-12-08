@@ -1,0 +1,73 @@
+Skenario,Kondisi,Kelas,Support,Accuracy (%),Precision (%),Recall (%),F1-Score (%)
+Skenario 1 (Baseline),1. Clean,beau_s line,6,66.67,80.0,66.67,72.73
+Skenario 1 (Baseline),1. Clean,black line,6,100.0,100.0,100.0,100.0
+Skenario 1 (Baseline),1. Clean,clubbing,6,100.0,100.0,100.0,100.0
+Skenario 1 (Baseline),1. Clean,mees_ line,6,83.33,100.0,83.33,90.91
+Skenario 1 (Baseline),1. Clean,normal,6,100.0,85.71,100.0,92.31
+Skenario 1 (Baseline),1. Clean,onycholysis,6,83.33,100.0,83.33,90.91
+Skenario 1 (Baseline),1. Clean,other,6,100.0,75.0,100.0,85.71
+Skenario 1 (Baseline),1. Clean,terry_s nail,6,100.0,85.71,100.0,92.31
+Skenario 1 (Baseline),1. Clean,white spot,6,83.33,100.0,83.33,90.91
+Skenario 1 (Baseline),2. Gaussian Noise,beau_s line,6,100.0,18.18,100.0,30.77
+Skenario 1 (Baseline),2. Gaussian Noise,black line,6,66.67,100.0,66.67,80.0
+Skenario 1 (Baseline),2. Gaussian Noise,clubbing,6,83.33,100.0,83.33,90.91
+Skenario 1 (Baseline),2. Gaussian Noise,mees_ line,6,0.0,0.0,0.0,0.0
+Skenario 1 (Baseline),2. Gaussian Noise,normal,6,66.67,100.0,66.67,80.0
+Skenario 1 (Baseline),2. Gaussian Noise,onycholysis,6,16.67,100.0,16.67,28.57
+Skenario 1 (Baseline),2. Gaussian Noise,other,6,33.33,40.0,33.33,36.36
+Skenario 1 (Baseline),2. Gaussian Noise,terry_s nail,6,16.67,100.0,16.67,28.57
+Skenario 1 (Baseline),2. Gaussian Noise,white spot,6,0.0,0.0,0.0,0.0
+Skenario 1 (Baseline),3. Gaussian Blur,beau_s line,6,66.67,80.0,66.67,72.73
+Skenario 1 (Baseline),3. Gaussian Blur,black line,6,100.0,85.71,100.0,92.31
+Skenario 1 (Baseline),3. Gaussian Blur,clubbing,6,100.0,100.0,100.0,100.0
+Skenario 1 (Baseline),3. Gaussian Blur,mees_ line,6,83.33,100.0,83.33,90.91
+Skenario 1 (Baseline),3. Gaussian Blur,normal,6,100.0,75.0,100.0,85.71
+Skenario 1 (Baseline),3. Gaussian Blur,onycholysis,6,50.0,100.0,50.0,66.67
+Skenario 1 (Baseline),3. Gaussian Blur,other,6,100.0,66.67,100.0,80.0
+Skenario 1 (Baseline),3. Gaussian Blur,terry_s nail,6,83.33,83.33,83.33,83.33
+Skenario 1 (Baseline),3. Gaussian Blur,white spot,6,83.33,100.0,83.33,90.91
+Skenario 1 (Baseline),4. Brightness,beau_s line,6,66.67,66.67,66.67,66.67
+Skenario 1 (Baseline),4. Brightness,black line,6,83.33,100.0,83.33,90.91
+Skenario 1 (Baseline),4. Brightness,clubbing,6,83.33,100.0,83.33,90.91
+Skenario 1 (Baseline),4. Brightness,mees_ line,6,50.0,100.0,50.0,66.67
+Skenario 1 (Baseline),4. Brightness,normal,6,100.0,85.71,100.0,92.31
+Skenario 1 (Baseline),4. Brightness,onycholysis,6,83.33,83.33,83.33,83.33
+Skenario 1 (Baseline),4. Brightness,other,6,83.33,45.45,83.33,58.82
+Skenario 1 (Baseline),4. Brightness,terry_s nail,6,100.0,85.71,100.0,92.31
+Skenario 1 (Baseline),4. Brightness,white spot,6,50.0,75.0,50.0,60.0
+Skenario 2 (Albumentations),1. Clean,beau_s line,6,83.33,100.0,83.33,90.91
+Skenario 2 (Albumentations),1. Clean,black line,6,100.0,85.71,100.0,92.31
+Skenario 2 (Albumentations),1. Clean,clubbing,6,100.0,100.0,100.0,100.0
+Skenario 2 (Albumentations),1. Clean,mees_ line,6,83.33,100.0,83.33,90.91
+Skenario 2 (Albumentations),1. Clean,normal,6,100.0,85.71,100.0,92.31
+Skenario 2 (Albumentations),1. Clean,onycholysis,6,50.0,75.0,50.0,60.0
+Skenario 2 (Albumentations),1. Clean,other,6,83.33,62.5,83.33,71.43
+Skenario 2 (Albumentations),1. Clean,terry_s nail,6,100.0,85.71,100.0,92.31
+Skenario 2 (Albumentations),1. Clean,white spot,6,83.33,100.0,83.33,90.91
+Skenario 2 (Albumentations),2. Gaussian Noise,beau_s line,6,100.0,17.65,100.0,30.0
+Skenario 2 (Albumentations),2. Gaussian Noise,black line,6,83.33,100.0,83.33,90.91
+Skenario 2 (Albumentations),2. Gaussian Noise,clubbing,6,16.67,100.0,16.67,28.57
+Skenario 2 (Albumentations),2. Gaussian Noise,mees_ line,6,0.0,0.0,0.0,0.0
+Skenario 2 (Albumentations),2. Gaussian Noise,normal,6,83.33,100.0,83.33,90.91
+Skenario 2 (Albumentations),2. Gaussian Noise,onycholysis,6,16.67,100.0,16.67,28.57
+Skenario 2 (Albumentations),2. Gaussian Noise,other,6,33.33,33.33,33.33,33.33
+Skenario 2 (Albumentations),2. Gaussian Noise,terry_s nail,6,33.33,100.0,33.33,50.0
+Skenario 2 (Albumentations),2. Gaussian Noise,white spot,6,0.0,0.0,0.0,0.0
+Skenario 2 (Albumentations),3. Gaussian Blur,beau_s line,6,83.33,62.5,83.33,71.43
+Skenario 2 (Albumentations),3. Gaussian Blur,black line,6,100.0,100.0,100.0,100.0
+Skenario 2 (Albumentations),3. Gaussian Blur,clubbing,6,100.0,100.0,100.0,100.0
+Skenario 2 (Albumentations),3. Gaussian Blur,mees_ line,6,83.33,100.0,83.33,90.91
+Skenario 2 (Albumentations),3. Gaussian Blur,normal,6,100.0,85.71,100.0,92.31
+Skenario 2 (Albumentations),3. Gaussian Blur,onycholysis,6,66.67,80.0,66.67,72.73
+Skenario 2 (Albumentations),3. Gaussian Blur,other,6,66.67,66.67,66.67,66.67
+Skenario 2 (Albumentations),3. Gaussian Blur,terry_s nail,6,100.0,100.0,100.0,100.0
+Skenario 2 (Albumentations),3. Gaussian Blur,white spot,6,66.67,80.0,66.67,72.73
+Skenario 2 (Albumentations),4. Brightness,beau_s line,6,66.67,57.14,66.67,61.54
+Skenario 2 (Albumentations),4. Brightness,black line,6,83.33,100.0,83.33,90.91
+Skenario 2 (Albumentations),4. Brightness,clubbing,6,83.33,71.43,83.33,76.92
+Skenario 2 (Albumentations),4. Brightness,mees_ line,6,50.0,100.0,50.0,66.67
+Skenario 2 (Albumentations),4. Brightness,normal,6,50.0,75.0,50.0,60.0
+Skenario 2 (Albumentations),4. Brightness,onycholysis,6,83.33,45.45,83.33,58.82
+Skenario 2 (Albumentations),4. Brightness,other,6,33.33,16.67,33.33,22.22
+Skenario 2 (Albumentations),4. Brightness,terry_s nail,6,66.67,100.0,66.67,80.0
+Skenario 2 (Albumentations),4. Brightness,white spot,6,0.0,0.0,0.0,0.0

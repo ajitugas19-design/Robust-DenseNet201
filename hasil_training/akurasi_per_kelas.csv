@@ -1,0 +1,9 @@
+Skenario,Kondisi,beau_s line,black line,clubbing,mees_ line,normal,onycholysis,other,terry_s nail,white spot
+Skenario 1 (Baseline),1. Clean,66.67,100.0,100.0,83.33,100.0,83.33,100.0,100.0,83.33
+Skenario 1 (Baseline),2. Gaussian Noise,100.0,66.67,83.33,0.0,66.67,16.67,33.33,16.67,0.0
+Skenario 1 (Baseline),3. Gaussian Blur,66.67,100.0,100.0,83.33,100.0,50.0,100.0,83.33,83.33
+Skenario 1 (Baseline),4. Brightness,66.67,83.33,83.33,50.0,100.0,83.33,83.33,100.0,50.0
+Skenario 2 (Albumentations),1. Clean,83.33,100.0,100.0,83.33,100.0,50.0,83.33,100.0,83.33
+Skenario 2 (Albumentations),2. Gaussian Noise,100.0,83.33,16.67,0.0,83.33,16.67,33.33,33.33,0.0
+Skenario 2 (Albumentations),3. Gaussian Blur,83.33,100.0,100.0,83.33,100.0,66.67,66.67,100.0,66.67
+Skenario 2 (Albumentations),4. Brightness,66.67,83.33,83.33,50.0,50.0,83.33,33.33,66.67,0.0
