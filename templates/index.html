@@ -30,6 +30,9 @@
       --warn-bg: #fffbeb;
       --warn-text: #b45309;
       --warn-border: #fde68a;
+      --err-bg: #fef2f2;
+      --err-text: #b91c1c;
+      --err-border: #fecaca;
       --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04);
       --shadow-card: 0 10px 30px -5px rgba(37, 99, 235, 0.06), 0 4px 12px -2px rgba(15, 23, 42, 0.03);
     }
@@ -181,7 +184,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .card-title {
@@ -212,6 +215,24 @@
       font-weight: 600;
       color: var(--slate-600);
       margin-bottom: 8px;
+    }
+
+    /* Info Guideline */
+    .upload-notice {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      font-size: 0.77rem;
+      color: var(--slate-600);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .upload-notice strong {
+      color: var(--navy-900);
     }
 
     /* Dropzone */
@@ -390,6 +411,7 @@
       margin-bottom: 20px;
       position: relative;
       overflow: hidden;
+      transition: all 0.2s ease;
     }
 
     .result-hero::before {
@@ -400,6 +422,20 @@
       bottom: 0;
       width: 4px;
       background: var(--blue-600);
+    }
+
+    .result-hero.rejected-state {
+      background: linear-gradient(135deg, var(--err-bg) 0%, #ffffff 100%);
+      border-color: var(--err-border);
+    }
+
+    .result-hero.rejected-state::before {
+      background: var(--err-text);
+    }
+
+    .result-hero.rejected-state .result-label,
+    .result-hero.rejected-state .result-score {
+      color: var(--err-text);
     }
 
     .result-top-meta {
@@ -419,6 +455,11 @@
       border: 1px solid var(--blue-200);
       padding: 3px 10px;
       border-radius: 999px;
+    }
+
+    .result-hero.rejected-state .model-chip {
+      color: var(--err-text);
+      border-color: var(--err-border);
     }
 
     .conf-caption {
@@ -560,14 +601,15 @@
 
     .error-msg {
       margin-top: 12px;
-      padding: 10px 12px;
+      padding: 11px 13px;
       border-radius: 10px;
-      background: #fef2f2;
-      border: 1px solid #fecaca;
-      color: #b91c1c;
+      background: var(--err-bg);
+      border: 1px solid var(--err-border);
+      color: var(--err-text);
       font-size: 0.82rem;
-      font-weight: 500;
+      font-weight: 600;
       display: none;
+      line-height: 1.45;
     }
 
     .spinner {
@@ -626,6 +668,15 @@
           </h2>
         </div>
 
+        <div class="upload-notice">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2" style="flex-shrink:0;margin-top:2px;">
+            <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          <div>
+            <strong>Khusus Citra Kuku:</strong> Unggah foto <em>close-up</em> kuku jari tangan atau kaki yang jelas. Sistem otomatis menolak foto selain kuku.
+          </div>
+        </div>
+
         <div class="dropzone" id="dropzone">
           <div class="upload-icon" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -636,7 +687,7 @@
           </div>
           <p>Pilih atau seret foto kuku ke area ini</p>
           <span>Format didukung: JPG, JPEG, PNG, dan BMP</span>
-          <input type="file" id="fileInput" accept=".jpg,.jpeg,.png,.bmp" hidden />
+          <input type="file" id="fileInput" accept="image/jpeg,image/png,image/bmp,.jpg,.jpeg,.png,.bmp" hidden />
         </div>
 
         <div class="preview-box">
@@ -647,7 +698,7 @@
               <circle cx="8.5" cy="8.5" r="1.5"/>
               <polyline points="21 15 16 10 5 21"/>
             </svg>
-            <span>Pratinjau citra akan tampil di sini</span>
+            <span>Pratinjau citra kuku akan tampil di sini</span>
           </div>
           <div class="file-tag" id="fileTag">
             <span id="fileNameText">-</span>
@@ -656,12 +707,12 @@
         </div>
 
         <button class="btn-primary" id="predictBtn" disabled>
-          Analisis Citra
+          Analisis Citra Kuku
         </button>
         <div class="error-msg" id="errorBox"></div>
 
         <div class="quality-section">
-          <span class="section-label">Pemeriksaan Kualitas Citra</span>
+          <span class="section-label">Pemeriksaan Kualitas &amp; Validasi Citra</span>
           <div class="quality-grid">
             <div class="q-item" id="boxRes">
               <div class="q-label">Resolusi Asli</div>
@@ -692,10 +743,10 @@
           </h2>
         </div>
 
-        <div class="result-hero">
+        <div class="result-hero" id="resultHero">
           <div class="result-top-meta">
-            <span class="model-chip">DenseNet201 • Input 224 × 224 RGB</span>
-            <span class="conf-caption">Skor Keyakinan Tertinggi</span>
+            <span class="model-chip" id="modelChip">DenseNet201 • Input 224 × 224 RGB</span>
+            <span class="conf-caption" id="confCaption">Skor Keyakinan Tertinggi</span>
           </div>
           <div class="result-main">
             <span class="result-label" id="topLabel">Menunggu Citra</span>
@@ -721,6 +772,8 @@
       "beau_s line", "black line", "clubbing", "mees_ line",
       "normal", "onycholysis", "other", "terry_s nail", "white spot"
     ];
+    const ALLOWED_MIME_TYPES = ["image/jpeg", "image/png", "image/bmp"];
+    const ALLOWED_EXTENSIONS = /\.(jpe?g|png|bmp)$/i;
 
     const dropzone = document.getElementById("dropzone");
     const fileInput = document.getElementById("fileInput");
@@ -732,6 +785,7 @@
     const predictBtn = document.getElementById("predictBtn");
     const errorBox = document.getElementById("errorBox");
     const probList = document.getElementById("probList");
+    const resultHero = document.getElementById("resultHero");
 
     let selectedFile = null;
 
@@ -757,7 +811,43 @@
       });
     }
 
-    renderBars(INITIAL_CLASSES.map(label => ({ label, probability: 0 })));
+    function resetResultPanel(isRejected = false, rejectReason = "") {
+      renderBars(INITIAL_CLASSES.map(label => ({ label, probability: 0 })));
+      if (isRejected) {
+        resultHero.classList.add("rejected-state");
+        document.getElementById("modelChip").textContent = "Validasi Citra Gagal";
+        document.getElementById("confCaption").textContent = "Status Input";
+        document.getElementById("topLabel").textContent = "Bukan Citra Kuku";
+        document.getElementById("topScore").textContent = "Ditolak";
+        document.getElementById("topDesc").textContent =
+          rejectReason || "Gambar tidak terdeteksi sebagai kuku manusia. Silakan unggah ulang foto close-up kuku jari tangan atau kaki.";
+      } else {
+        resultHero.classList.remove("rejected-state");
+        document.getElementById("modelChip").textContent = "DenseNet201 • Input 224 × 224 RGB";
+        document.getElementById("confCaption").textContent = "Skor Keyakinan Tertinggi";
+        document.getElementById("topLabel").textContent = "Menunggu Citra";
+        document.getElementById("topScore").textContent = "0.00%";
+        document.getElementById("topDesc").textContent =
+          "Unggah foto kuku dengan pencahayaan yang jelas untuk memulai analisis klasifikasi otomatis pada 9 kategori kondisi kuku.";
+      }
+    }
+
+    resetResultPanel(false);
+
+    function showError(msg) {
+      errorBox.textContent = msg;
+      errorBox.style.display = "block";
+    }
+
+    function clearSelectedFile() {
+      selectedFile = null;
+      fileInput.value = "";
+      previewImg.style.display = "none";
+      previewImg.src = "";
+      placeholderText.style.display = "flex";
+      fileTag.style.display = "none";
+      predictBtn.disabled = true;
+    }
 
     function formatBytes(bytes) {
       if (bytes < 1024) return `${bytes} B`;
@@ -767,19 +857,36 @@
 
     function handleFile(file) {
       if (!file) return;
-      selectedFile = file;
       errorBox.style.display = "none";
+      resetResultPanel(false);
 
-      fileNameText.textContent = file.name.length > 32 ? file.name.slice(0, 29) + "..." : file.name;
-      fileSizeText.textContent = formatBytes(file.size);
-      fileTag.style.display = "flex";
+      const validMime = ALLOWED_MIME_TYPES.includes(file.type);
+      const validExt = ALLOWED_EXTENSIONS.test(file.name);
+      if (!validMime && !validExt) {
+        clearSelectedFile();
+        showError("Format file ditolak. Hanya file gambar JPG, JPEG, PNG, atau BMP yang diperbolehkan.");
+        return;
+      }
 
       const reader = new FileReader();
       reader.onload = (e) => {
-        previewImg.src = e.target.result;
-        previewImg.style.display = "block";
-        placeholderText.style.display = "none";
-        predictBtn.disabled = false;
+        const tempImg = new Image();
+        tempImg.onload = () => {
+          selectedFile = file;
+          fileNameText.textContent = file.name.length > 32 ? file.name.slice(0, 29) + "..." : file.name;
+          fileSizeText.textContent = formatBytes(file.size);
+          fileTag.style.display = "flex";
+
+          previewImg.src = e.target.result;
+          previewImg.style.display = "block";
+          placeholderText.style.display = "none";
+          predictBtn.disabled = false;
+        };
+        tempImg.onerror = () => {
+          clearSelectedFile();
+          showError("File gambar rusak atau tidak dapat dibaca.");
+        };
+        tempImg.src = e.target.result;
       };
       reader.readAsDataURL(file);
     }
@@ -816,7 +923,7 @@
       if (!selectedFile) return;
 
       predictBtn.disabled = true;
-      predictBtn.innerHTML = `<span class="spinner"></span> Menganalisis Citra...`;
+      predictBtn.innerHTML = `<span class="spinner"></span> Memvalidasi &amp; Menganalisis...`;
       errorBox.style.display = "none";
 
       const formData = new FormData();
@@ -829,26 +936,33 @@
         });
         const data = await res.json();
 
-        if (!res.ok) {
-          throw new Error(data.error || "Terjadi kesalahan saat klasifikasi.");
+        if (data.quality) {
+          document.getElementById("qRes").textContent = data.quality.resolution || "-";
+          updateQualityBox("boxBright", "qBright", data.quality.brightness || "-", ["gelap", "terlalu terang"]);
+          updateQualityBox("boxSharp", "qSharp", data.quality.sharpness || "-", ["buram", "blur"]);
+          updateQualityBox("boxNoise", "qNoise", data.quality.noise || "-", ["tinggi"]);
         }
 
+        if (!res.ok || data.is_valid_nail === false) {
+          const reason = data.error || data.reason || "Citra yang diunggah bukan foto kuku yang valid.";
+          resetResultPanel(true, reason);
+          showError(`Citra Ditolak: ${reason}`);
+          return;
+        }
+
+        resultHero.classList.remove("rejected-state");
+        document.getElementById("modelChip").textContent = "DenseNet201 • Input 224 × 224 RGB";
+        document.getElementById("confCaption").textContent = "Skor Keyakinan Tertinggi";
         document.getElementById("topLabel").textContent = data.top_label;
         document.getElementById("topScore").textContent = `${data.top_confidence.toFixed(2)}%`;
         document.getElementById("topDesc").textContent = data.description;
 
-        document.getElementById("qRes").textContent = data.quality.resolution;
-        updateQualityBox("boxBright", "qBright", data.quality.brightness, ["gelap", "terlalu terang"]);
-        updateQualityBox("boxSharp", "qSharp", data.quality.sharpness, ["buram", "blur"]);
-        updateQualityBox("boxNoise", "qNoise", data.quality.noise, ["tinggi"]);
-
         renderBars(data.predictions);
       } catch (err) {
-        errorBox.textContent = err.message;
-        errorBox.style.display = "block";
+        showError(err.message || "Terjadi kesalahan saat memproses citra.");
       } finally {
         predictBtn.disabled = false;
-        predictBtn.textContent = "Analisis Citra";
+        predictBtn.textContent = "Analisis Citra Kuku";
       }
     }
 

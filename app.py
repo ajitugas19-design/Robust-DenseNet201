@@ -8,6 +8,12 @@ from flask import Flask, jsonify, render_template, request
 from PIL import Image
 from torchvision import models, transforms
 
+try:
+    from transformers import CLIPModel, CLIPProcessor
+    HAS_CLIP = True
+except ImportError:
+    HAS_CLIP = False
+
 app = Flask(__name__)
 
 # ====== KONFIGURASI MODEL UTAMA ======
@@ -16,6 +22,11 @@ MODEL_PATH = BASE_DIR / "hasil_training" / "skenario2_albumentations_best.pt"
 
 IMG_SIZE = (224, 224)
 VALID_EXT = {".jpg", ".jpeg", ".png", ".bmp"}
+
+# Ambang batas validasi khusus citra kuku
+MIN_NAIL_CLIP_SCORE = 0.65      # Minimal 65% kecocokan sebagai foto kuku/jari
+MIN_CLASS_CONFIDENCE = 55.0     # Minimal 55% confidence pada kelas penyakit teratas
+MAX_NORMALIZED_ENTROPY = 0.72   # Maksimal sebaran ketidakpastian antar 9 kelas
 
 CLASS_NAMES = [
     "beau_s line",
@@ -98,7 +109,57 @@ def load_pytorch_checkpoint(pt_path: Path):
         return None, False, "Gagal Memuat Model"
 
 
+def load_nail_gatekeeper():
+    """Memuat model CLIP untuk memfilter apakah citra merupakan foto kuku."""
+    if not HAS_CLIP:
+        return None, None
+    try:
+        model_id = "openai/clip-vit-base-patch32"
+        processor = CLIPProcessor.from_pretrained(model_id)
+        clip_model = CLIPModel.from_pretrained(model_id).to(DEVICE)
+        clip_model.eval()
+        return clip_model, processor
+    except Exception:
+        return None, None
+
+
 MODEL, MODEL_LOADED, MODEL_STATUS = load_pytorch_checkpoint(MODEL_PATH)
+CLIP_MODEL, CLIP_PROCESSOR = load_nail_gatekeeper()
+
+NAIL_PROMPTS = [
+    "a close-up macro photo of a human fingernail or toenail",
+    "a medical photo of nail disease or finger nail condition",
+    "a photo of a human face, portrait, or selfie",
+    "a photo of scenery, nature, animals, food, vehicles, or household objects",
+    "a screenshot, text document, chart, logo, or cartoon illustration",
+]
+
+
+def is_valid_nail_image(pil_img: Image.Image) -> tuple[bool, str]:
+    """Memvalidasi apakah citra yang diunggah adalah foto kuku manusia."""
+    if CLIP_MODEL is None or CLIP_PROCESSOR is None:
+        return True, "OK"
+
+    inputs = CLIP_PROCESSOR(
+        text=NAIL_PROMPTS,
+        images=pil_img,
+        return_tensors="pt",
+        padding=True,
+    ).to(DEVICE)
+
+    with torch.no_grad():
+        outputs = CLIP_MODEL(**inputs)
+        probs = outputs.logits_per_image.softmax(dim=1)[0].cpu().numpy()
+
+    nail_score = float(probs[0] + probs[1])
+
+    if nail_score < MIN_NAIL_CLIP_SCORE:
+        return False, (
+            f"Gambar tidak terdeteksi sebagai kuku manusia (skor kesesuaian kuku: {nail_score * 100:.1f}%). "
+            "Harap unggah foto close-up kuku jari tangan atau kaki yang jelas."
+        )
+
+    return True, "Valid"
 
 
 def analyze_image_quality(pil_img: Image.Image) -> dict:
@@ -176,18 +237,28 @@ def index():
 @app.route("/predict", methods=["POST"])
 def predict():
     if MODEL is None:
-        return jsonify({"error": "File model DenseNet201 tidak ditemukan di server."}), 500
+        return jsonify({
+            "is_valid_nail": False,
+            "error": "File model DenseNet201 tidak ditemukan di server."
+        }), 500
 
     if "file" not in request.files:
-        return jsonify({"error": "Tidak ada file citra yang dikirim."}), 400
+        return jsonify({
+            "is_valid_nail": False,
+            "error": "Tidak ada file citra yang dikirim."
+        }), 400
 
     file = request.files["file"]
     if not file.filename:
-        return jsonify({"error": "Nama file kosong."}), 400
+        return jsonify({
+            "is_valid_nail": False,
+            "error": "Nama file kosong."
+        }), 400
 
     ext = Path(file.filename).suffix.lower()
     if ext not in VALID_EXT:
         return jsonify({
+            "is_valid_nail": False,
             "error": f"Format file tidak didukung. Gunakan: {', '.join(sorted(VALID_EXT))}"
         }), 400
 
@@ -197,11 +268,24 @@ def predict():
         pil_img.verify()
         pil_img = Image.open(io.BytesIO(raw_bytes)).convert("RGB")
     except Exception:
-        return jsonify({"error": "File gambar rusak atau tidak dapat dibaca."}), 400
+        return jsonify({
+            "is_valid_nail": False,
+            "error": "File gambar rusak atau tidak dapat dibaca."
+        }), 400
 
     quality = analyze_image_quality(pil_img)
-    input_tensor = INFER_TRANSFORM(pil_img).unsqueeze(0).to(DEVICE)
 
+    # 1. Validasi apakah citra benar-benar foto kuku (CLIP Gatekeeper)
+    is_nail, reject_reason = is_valid_nail_image(pil_img)
+    if not is_nail:
+        return jsonify({
+            "is_valid_nail": False,
+            "error": reject_reason,
+            "quality": quality,
+        }), 422
+
+    # 2. Inferensi model utama DenseNet201
+    input_tensor = INFER_TRANSFORM(pil_img).unsqueeze(0).to(DEVICE)
     with torch.no_grad():
         logits = MODEL(input_tensor)
         probs = torch.softmax(logits, dim=1)[0].cpu().numpy()
@@ -213,7 +297,21 @@ def predict():
     results.sort(key=lambda item: item["probability"], reverse=True)
     top = results[0]
 
+    # 3. Filter Out-of-Distribution (OOD): tolak jika confidence rendah atau entropy terlalu tinggi
+    eps = 1e-12
+    norm_entropy = float(-np.sum(probs * np.log(probs + eps)) / np.log(len(CLASS_NAMES)))
+    if top["probability"] < MIN_CLASS_CONFIDENCE or norm_entropy > MAX_NORMALIZED_ENTROPY:
+        return jsonify({
+            "is_valid_nail": False,
+            "error": (
+                "Citra tidak dikenali sebagai kondisi kuku yang valid atau foto terlalu buram. "
+                "Pastikan fokus kamera langsung pada lempeng kuku."
+            ),
+            "quality": quality,
+        }), 422
+
     return jsonify({
+        "is_valid_nail": True,
         "top_label": top["label"],
         "top_confidence": top["probability"],
         "description": CLASS_INFO.get(top["label"], ""),
